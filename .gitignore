@@ -1,0 +1,24 @@
+node_modules/
+.data/
+.smoke-data/
+.acceptance-data-*/
+*.log
+
+# Dependencies, local runtime data, and build output
+/.tools/
+/artifacts/
+/data/
+/src/native/*.exe
+/.v[0-9]*/
+/.material-*.cjs
+/.preview-probe.cjs
+.env
+.env.*
+
+# Only the checked-in test fixtures and documentation belong in research.
+/research/*
+!/research/*.md
+!/research/led.bin
+!/research/lighting-oem.json
+!/research/lighting-wire-samples.json
+!/research/reference-prior-layout.json

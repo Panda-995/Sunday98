@@ -1,0 +1,1 @@
+'use strict';const {app,BrowserWindow}=require('electron');app.whenReady().then(async()=>{const w=new BrowserWindow({width:328,height:628,useContentSize:true,frame:false,show:false,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false}});await w.loadFile(require('node:path').join(__dirname,'sidebar.html'));w.show();});app.on('window-all-closed',()=>app.quit());

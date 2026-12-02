@@ -1,0 +1,7 @@
+Xiaohongshu icon
+Source: https://github.com/simple-icons/simple-icons/blob/develop/icons/xiaohongshu.svg
+Project: Simple Icons
+License: CC0-1.0 (https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md)
+Brand trademarks belong to their respective owners.
+
+FOXORA logo supplied by the user; code-native mark adaptation from the approved reference.

@@ -1,0 +1,11 @@
+/* Photographed cap contours remain visible under a restrained light reflection. */
+.reference-board .key-texture{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;stroke:none;z-index:0;filter:var(--cap-filter)}
+.keyboard.reference-board .key .key-face{inset:var(--cap-top) var(--cap-right) var(--cap-bottom) var(--cap-left);background:radial-gradient(ellipse at 35% 10%,#f7f8f5,#edefeb 75%,#e5e8e4);opacity:1;mix-blend-mode:normal;box-shadow:inset 0 .4px #ffffff90;border-radius:2px;z-index:1;pointer-events:none}
+.keyboard.reference-board .key .led-face{inset:var(--cap-top) var(--cap-right) var(--cap-bottom) var(--cap-left);z-index:2;border-radius:2px;background:radial-gradient(ellipse at 50% 115% in oklab,rgb(var(--led-rgb,0 0 0)/.48),rgb(var(--led-rgb,0 0 0)/.12) 55%,transparent 95%);mix-blend-mode:screen;mask-image:linear-gradient(transparent,#000 12% 84%,transparent);opacity:var(--led-level,0)}
+.lighting-stage .reference-board .keyboard-surface>g{filter:none}
+.lighting-stage .reference-board .key-texture{filter:var(--cap-filter) brightness(.9)}
+.lighting-stage .reference-board .key .led-under{inset:1% 2% 0;background:none;box-shadow:0 1px 1.4px rgb(var(--led-rgb,0 0 0)/.95),0 2px 3.5px rgb(var(--led-rgb,0 0 0)/.58);mix-blend-mode:screen}
+.lighting-stage .reference-board .key .led-under:after{height:1px;left:9%;right:9%;bottom:0;opacity:.85;background:linear-gradient(90deg in oklab,transparent,rgb(var(--led-rgb,0 0 0)/.9) 25%,rgb(var(--led-rgb,0 0 0)) 50%,rgb(var(--led-rgb,0 0 0)/.9) 75%,transparent)}
+.lighting-stage .reference-board .key .key-legend{color:#26352b;text-shadow:0 .4px #ffffff70}
+.test-stage .keyboard.physical-press .key .key-face,.test-stage .keyboard.physical-press .key.test-held .key-face{background:radial-gradient(ellipse at 35% 10%,#f7f8f5,#edefeb 75%,#e5e8e4);opacity:1;box-shadow:inset 0 .4px #ffffff90}
+@media(forced-colors:active){.keyboard.reference-board .key .key-face{background:Canvas;opacity:1;mix-blend-mode:normal}.keyboard.reference-board .key .key-legend{color:CanvasText;text-shadow:none}.keyboard.reference-board .key .led-face{display:none}.lighting-stage .reference-board .key-texture{filter:var(--cap-filter)}}

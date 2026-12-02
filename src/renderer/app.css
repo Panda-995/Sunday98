@@ -1,0 +1,33 @@
+/* Native application surfaces; the approved nine-color system remains authoritative. */
+body{padding:0;background:var(--wash);overflow:hidden}
+.app{width:100%;max-width:none;height:100vh;min-height:0;border-radius:0;border:0;box-shadow:none}
+.window-bar{-webkit-app-region:drag;user-select:none}.window-controls{-webkit-app-region:no-drag}.window-controls button{min-width:38px;min-height:30px}.window-controls button:hover{background:var(--soft)}
+main{min-height:0;scrollbar-gutter:stable;scrollbar-color:var(--case-dark) transparent}
+.battery-pill{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--accent);white-space:nowrap}
+.battery-pill svg{width:13px;height:16px}.battery-icon{display:inline-block;width:22px;height:12px;border:1.5px solid var(--accent);border-radius:3px;padding:2px;position:relative}.battery-icon:after{content:'';position:absolute;width:2px;height:5px;background:var(--accent);right:-4px;top:2px;border-radius:1px}.battery-icon b{height:100%;display:block;background:var(--accent);border-radius:1px;max-width:100%}
+.heading-tools{display:flex;align-items:center;gap:16px}.profile-toolbar>div{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.profile-controls{flex-wrap:wrap}.profile-controls button{min-height:32px;min-width:32px}
+.macro-resident-note{margin:-10px 0 22px;color:var(--muted);font-size:11px;line-height:1.7;max-width:76ch}.macro-name{font-size:20px!important;font-weight:600;border:0!important;background:transparent!important;padding:0 0 5px!important;min-height:30px!important;max-width:280px}.event-key{width:100px;min-height:30px!important;cursor:pointer}.event-action{padding:6px 9px;border-radius:6px;background:var(--wash)}
+.macro-bottom{flex-wrap:wrap;gap:10px}.macro-bottom>div{display:flex;gap:8px}.macro-bottom label{font-size:11px}
+.device-busy main [data-action="save-light"],.device-busy main [data-action="save-drafts"]{cursor:progress}.device-busy #write-status{color:var(--accent)}
+button{transition:background-color 160ms,border-color 160ms,box-shadow 160ms,translate 180ms cubic-bezier(.2,.8,.2,1)}
+button:active:not(:disabled):not(.key){translate:0 1px}.primary:hover:not(:disabled){box-shadow:0 5px 13px -7px var(--accent)}.primary:active:not(:disabled){box-shadow:none}
+.theme-tile,.swatch{transition:background-color .3s,border-color .2s,translate .22s cubic-bezier(.2,.8,.2,1)}.theme-tile:hover{translate:0 -3px}.swatch:hover{translate:0 -2px}
+.key.selected{animation:key-settle 240ms cubic-bezier(.18,.9,.25,1.25)}
+@keyframes key-settle{0%{translate:0 2px}55%{translate:0 -2px}100%{translate:0 0}}
+.hero{position:relative}.hero-label:after{content:'';width:44px;height:42px;position:absolute;right:24px;top:70px;background:var(--accent);opacity:.38;mask:url('assets/peace-emblem.png') center/contain no-repeat;rotate:9deg;pointer-events:none;transition:rotate .3s,translate .3s}.hero:hover .hero-label:after{rotate:1deg;translate:0 -2px}
+.spring-note{position:relative}.spring-note:before{content:'';position:absolute;width:28px;height:23px;left:10px;top:12px;background:var(--accent);opacity:.32;mask:url('assets/bunny-nameplate.png') left center/100px auto no-repeat;rotate:-12deg;pointer-events:none}
+.spring-note img{transition:rotate .35s,translate .35s;transform-origin:50% 90%}.spring-note:hover img{rotate:-5deg;translate:0 -3px}
+.saved-moment .brand-mark{animation:save-bloom 550ms cubic-bezier(.2,.8,.2,1)}
+@keyframes save-bloom{0%{rotate:0deg;scale:1}45%{rotate:85deg;scale:1.18}100%{rotate:180deg;scale:1}}
+.toast{max-width:min(620px,85vw);white-space:normal;line-height:1.6}.toast.visible{animation:toast-in 240ms cubic-bezier(.16,1,.3,1)}
+@keyframes toast-in{from{translate:0 6px;opacity:0}to{translate:0 0;opacity:1}}
+.page-content{animation:none}button:disabled{cursor:not-allowed}.event-table{font-variant-numeric:tabular-nums}
+::selection{background:var(--soft);color:var(--ink)}input{caret-color:var(--accent)}
+@media(max-height:820px){main{padding-top:22px}.sidebar{padding-top:24px}.brand{padding-bottom:22px}.spring-note img{height:80px;width:110px}.page-heading{margin-bottom:18px}.keyboard-wrap{padding-top:24px;padding-bottom:24px}.sidebar-bottom .spring-note{margin-top:0}.home-hero .keyboard-wrap{padding-top:25px;padding-bottom:27px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+.profile-name{border:0!important;background:transparent!important;padding:0!important;min-height:28px!important;font-weight:600;font-size:14px!important;max-width:220px}.profile-name:focus{background:var(--wash)!important;padding:0 6px!important}
+
+.profile-empty{padding:46px 24px;text-align:center;color:var(--accent)}.profile-empty i{display:block;width:90px;height:45px;margin:0 auto 18px;background:var(--case-dark);mask:url(assets/peace-emblem.png) center/contain no-repeat;rotate:-8deg}.profile-empty p{font-size:12px;margin-top:9px}
+
+.color-sample.is-rainbow{background:linear-gradient(135deg,#e5b6aa,#e2d3a2,#b7cca7,#a5c6d5,#c9b0d9)!important;box-shadow:inset 0 1px 2px #fff9}

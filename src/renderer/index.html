@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="color-scheme" content="light"><title>Sunday98 · 键盘设置</title>
+  <link rel="preload" as="image" href="assets/keyboard-front.webp"><link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ui-v2.css"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="refinement.css"><link rel="stylesheet" href="audit.css"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="shortcuts.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="hardware-layout.css"><link rel="stylesheet" href="reference-keyboard.css"><link rel="stylesheet" href="lighting-material.css"><link rel="stylesheet" href="about.css"><link rel="stylesheet" href="lighting-editor.css"><link rel="stylesheet" href="key-press.css"><link rel="stylesheet" href="key-material.css"><link rel="stylesheet" href="usage.css">
+  <script src="assets/keyboard-data.js" defer></script><script src="assets/design-data.js" defer></script>
+  <script src="lighting-presets.js" defer></script><script src="lighting-selection.js" defer></script><script src="lighting-engine.js" defer></script><script src="view-memory.js" defer></script><script src="key-test.js" defer></script><script src="color-picker.js" defer></script><script src="shortcuts.js" defer></script><script src="shortcuts-ui.js" defer></script><script src="motion.js" defer></script><script src="key-material.js" defer></script><script src="usage.js" defer></script><script src="reference-keyboard.js" defer></script><script src="emblem-light.js" defer></script><script src="about.js" defer></script><script src="renderer.js" defer></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="window-bar"><div class="window-word">FOXORA <span>/</span> Sunday98</div><span>键盘设置</span><div class="window-controls"><button aria-label="收起到托盘" data-action="minimize">—</button><button aria-label="关闭窗口" data-action="close-window">×</button></div></header>
+    <aside class="sidebar"><span id="nav-motion-marker" aria-hidden="true"></span>
+      <a class="brand" href="#home"><span class="brand-mark" id="brand-mark"></span><div>Sunday<span class="brand-98">98</span><small>by FOXORA</small></div></a>
+      <div class="sidebar-caption">键盘设置</div>
+      <nav aria-label="主导航" id="navigation"></nav>
+      <div class="sidebar-bottom"><div class="spring-note"><img src="assets/spring-fox.png" alt=""></div><button class="nav-item settings-nav" data-page="settings"></button><div class="sidebar-version">Sunday98 <span><b id="app-version">v0.7.0</b></span></div></div>
+    </aside>
+    <main id="content" tabindex="-1"></main>
+    <footer class="status-bar"><span><i class="status-dot"></i><span id="connection-status">USB 有线</span></span><span id="footer-theme">浅绿</span><span><span id="write-status">正在读取键盘…</span></span></footer>
+  </div>
+  <section class="minimized-state" id="minimized-state" hidden><img src="assets/spring-fox.png" alt=""><h1>Sunday98 已收起</h1><p>移到右下角图标查看连接状态，点击恢复窗口。</p><button class="quiet" data-action="restore-window">恢复窗口</button></section>
+  <div class="tray-dock" id="tray-dock" hidden><span class="dock-caption">系统托盘预览</span><button id="tray-icon" data-action="restore-window" aria-label="Sunday98，点击恢复窗口" aria-describedby="tray-tooltip"></button><span class="dock-clock" id="dock-clock"></span></div>
+  <div class="tray-tooltip" id="tray-tooltip" role="tooltip" hidden></div>
+  <dialog id="shortcut-editor" aria-labelledby="shortcut-dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="tray-preview" id="tray-preview" hidden></div>
+</body></html>

@@ -1,0 +1,20 @@
+'use strict';
+const fs=require('node:fs');const path=require('node:path');
+const P=require('./protocol.cjs');
+const defaults=()=>({version:1,settings:{theme:'sage',liveLighting:true,linked:true,resident:true,startup:false,closeBehavior:'tray'},profiles:[],lightingPresets:[],macros:[],activeProfile:''});
+function validate(value){
+ if(!value||value.version!==1||!Array.isArray(value.profiles)||value.profiles.length>100||!Array.isArray(value.macros)||value.macros.length>12)throw Error('配置文件格式不支持');
+ if(JSON.stringify(value).length>2000000)throw Error('配置文件过大');
+ if(value.workspace){const w=value.workspace;if(w.version!==1||!w.bindings||typeof w.bindings!=='object')throw Error('草稿数据无效');for(const [id,b]of Object.entries(w.bindings)){const [layer,key]=id.split(':');if(!['base','fn1'].includes(layer)||!P.KEY_BY_ID.has(key))throw Error('草稿键位无效');P.encodeBinding(b.bytes?{type:'raw',bytes:b.bytes}:b);}if(w.emblemLighting)P.patchEmblem(Buffer.alloc(128),w.emblemLighting);if(w.lighting)P.patchLighting(Buffer.alloc(128),Buffer.alloc(512),Buffer.alloc(378),w.lighting);}
+ for(const p of value.profiles){if(typeof p.name!=='string'||!p.name.trim()||p.name.length>60||!p.layers||typeof p.layers!=='object')throw Error('配置名称或键位数据无效');for(const [l,bindings]of Object.entries(p.layers)){if(!/^[0-3]$/.test(l))throw Error('配置层无效');P.patchMappings(Buffer.alloc(512),bindings,Number(l));}if(p.emblemLighting)P.patchEmblem(Buffer.alloc(128),p.emblemLighting);if(p.lighting)P.patchLighting(Buffer.alloc(128),Buffer.alloc(512),Buffer.alloc(378),p.lighting);}
+ if(value.lightingPresets!==undefined){if(!Array.isArray(value.lightingPresets)||value.lightingPresets.length>48)throw Error('灯光预设数量无效');const ids=new Set(),names=new Set();for(const preset of value.lightingPresets){if(!preset||typeof preset.id!=='string'||!/^[a-z0-9-]{1,64}$/i.test(preset.id)||ids.has(preset.id)||typeof preset.name!=='string'||!preset.name.trim()||preset.name.length>32||names.has(preset.name)||!preset.lighting)throw Error('灯光预设数据无效');ids.add(preset.id);names.add(preset.name);P.patchLighting(Buffer.alloc(128),Buffer.alloc(512),Buffer.alloc(378),preset.lighting);}}
+ const slots=new Set();for(const m of value.macros){if(typeof m.name!=='string'||m.name.length>60||!Array.isArray(m.events)||m.events.length>1000||!['once','repeat'].includes(m.mode)||!Number.isInteger(m.slot)||m.slot<0||m.slot>11||slots.has(m.slot))throw Error('宏数据无效');slots.add(m.slot);for(const e of m.events)if(!Number.isInteger(e.code)||e.code<1||e.code>65535||typeof e.key!=='string'||e.key.length>40||!['按下','松开'].includes(e.action)||!Number.isFinite(e.time)||e.time<0||e.time>60000)throw Error('宏事件无效');}
+ const s=value.settings||{};for(const k of ['linked','resident','startup'])if(typeof s[k]!=='boolean')throw Error('设置数据无效');if(!['tray','exit'].includes(s.closeBehavior))throw Error('关闭方式无效');
+ if(s.liveLighting!==undefined&&typeof s.liveLighting!=='boolean')throw Error('灯光同步设置无效');if(s.recentColors!==undefined&&(!Array.isArray(s.recentColors)||s.recentColors.length>6||s.recentColors.some(c=>!/^#[0-9a-f]{6}$/i.test(c))))throw Error('最近颜色数据无效');
+ if(!['klein','red','orange','gold','almond','ice','silver','sage','lilac'].includes(s.theme))throw Error('主题无效');
+ return value;
+}
+class Store{constructor(dir){this.dir=dir;this.file=path.join(dir,'state.json');fs.mkdirSync(dir,{recursive:true});this.value=defaults();try{this.value=validate(JSON.parse(fs.readFileSync(this.file,'utf8')));}catch(e){if(fs.existsSync(this.file))fs.copyFileSync(this.file,this.file+'.invalid-'+Date.now());try{this.value=validate(JSON.parse(fs.readFileSync(this.file+'.previous','utf8')));}catch{}}this.value.lightingPresets??=[];delete this.value.settings.reduce;delete this.value.settings.emblemPickerColor;this.value.settings.liveLighting??=true;}
+
+ save(value){validate(value);const tmp=this.file+'.tmp';fs.writeFileSync(tmp,JSON.stringify(value,null,2));if(fs.existsSync(this.file))fs.copyFileSync(this.file,this.file+'.previous');fs.renameSync(tmp,this.file);this.value=value;return true;}}
+module.exports={Store,validate,defaults};

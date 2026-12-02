@@ -1,0 +1,286 @@
+{
+  "source": "Original Sunday98 KB.ini and Text/sc, Text/en text.xml",
+  "sha256": "93f59c8b49e62ffca8073bddca953d866d387f9eb5bcd90a1d354c2646de0f10",
+  "effects": [
+    {
+      "option": 1,
+      "values": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "常亮模式",
+      "english": "Fixed_on"
+    },
+    {
+      "option": 2,
+      "values": [
+        2,
+        3,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "呼吸模式",
+      "english": "Respire"
+    },
+    {
+      "option": 3,
+      "values": [
+        3,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "name": "梦幻彩虹",
+      "english": "Rainbow"
+    },
+    {
+      "option": 4,
+      "values": [
+        4,
+        19,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "一触即发",
+      "english": "Flash_away"
+    },
+    {
+      "option": 5,
+      "values": [
+        5,
+        15,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "雨中漫步",
+      "english": "Raindrops"
+    },
+    {
+      "option": 6,
+      "values": [
+        6,
+        13,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "彩虹轮盘",
+      "english": "Rainbow_wheel"
+    },
+    {
+      "option": 7,
+      "values": [
+        7,
+        20,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "涟漪扩散",
+      "english": "Ripples_shining"
+    },
+    {
+      "option": 8,
+      "values": [
+        8,
+        16,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "繁星点点",
+      "english": "Stars_twinkle"
+    },
+    {
+      "option": 9,
+      "values": [
+        9,
+        18,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "踏雪无痕",
+      "english": "Shadow_disappear"
+    },
+    {
+      "option": 10,
+      "values": [
+        10,
+        5,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "川流不息",
+      "english": "Retro_snake"
+    },
+    {
+      "option": 11,
+      "values": [
+        11,
+        7,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "随波逐流",
+      "english": "Neon_stream"
+    },
+    {
+      "option": 12,
+      "values": [
+        12,
+        17,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "如影随形",
+      "english": "Reaction"
+    },
+    {
+      "option": 13,
+      "values": [
+        13,
+        12,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "正弦光波",
+      "english": "Sine_wave"
+    },
+    {
+      "option": 14,
+      "values": [
+        14,
+        8,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "左右扫描",
+      "english": "Retinue scanning"
+    },
+    {
+      "option": 15,
+      "values": [
+        15,
+        28,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "name": "旋转风车",
+      "english": "Rotating windmill"
+    },
+    {
+      "option": 16,
+      "values": [
+        16,
+        30,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "name": "七彩瀑布",
+      "english": "Colorful waterfall"
+    },
+    {
+      "option": 17,
+      "values": [
+        17,
+        14,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "name": "花开富贵",
+      "english": "Blossoming"
+    },
+    {
+      "option": 18,
+      "values": [
+        18,
+        29,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "name": "旋转风暴",
+      "english": "Rotating storm"
+    },
+    {
+      "option": 19,
+      "values": [
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "自定义模式",
+      "english": "Self-define"
+    },
+    {
+      "option": 20,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "关闭",
+      "english": "OFF"
+    }
+  ]
+}
