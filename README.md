@@ -59,7 +59,7 @@ npm run installer
 
 熊猫不是猫 · [小红书主页](https://xhslink.cn/o/2pNNTwJOYjg)
 
-仅供个人使用，禁止贩卖。完整提示见[个人使用说明](installer/personal-use.txt)。FOXORA 和其他品牌标识归各自权利人所有。
+本项目以 [AGPL-3.0](LICENSE) 开源，可自由使用、修改和再分发，包括商用；基于本项目对外提供网络服务时，需同样以 AGPL-3.0 开源。安装包内附的说明见[授权说明](installer/personal-use.txt)。FOXORA 和其他品牌标识归各自权利人所有。
 
 ## 许可证
 
