@@ -44,18 +44,18 @@ Uninstallable=yes
 SetupLogging=yes
 VersionInfoCompany=熊猫不是猫
 VersionInfoDescription=Sunday98 安装程序
-VersionInfoCopyright=仅供个人使用，禁止贩卖
+VersionInfoCopyright=AGPL-3.0 · 熊猫不是猫制作
 
 [Languages]
 Name: "chinesesimp"; MessagesFile: "ChineseSimplified.isl"
 
 [Messages]
 WelcomeLabel1=欢迎使用 Sunday98
-WelcomeLabel2=为 FOXORA Sunday98 设置键位、快捷键与灯光。%n%n项目由熊猫不是猫制作。%n仅供个人使用，禁止贩卖。%n%n接下来可以选择安装位置。
+WelcomeLabel2=为 FOXORA Sunday98 设置键位、快捷键与灯光。%n%n项目由熊猫不是猫制作。%n本项目以 AGPL-3.0 开源，可自由使用、修改和再分发。%n%n接下来可以选择安装位置。
 SelectDirLabel3=选择 Sunday98 的安装位置。配置与备份会单独保存在当前用户的数据目录。
 FinishedHeadingLabel=Sunday98 已准备好
-FinishedLabel=安装完成。%n%n项目由熊猫不是猫制作，仅供个人使用，禁止贩卖。%n可在“设置 → 关于驱动”查看作者的小红书主页。
-BeveledLabel=熊猫不是猫制作 · 仅供个人使用，禁止贩卖
+FinishedLabel=安装完成。%n%n项目由熊猫不是猫制作，以 AGPL-3.0 开源。%n可在“设置 → 关于驱动”查看作者的小红书主页。
+BeveledLabel=熊猫不是猫制作 · AGPL-3.0 开源
 
 [Tasks]
 Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: "快捷方式："
