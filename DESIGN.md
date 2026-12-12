@@ -6,7 +6,7 @@ The supplied transparent front render supplies the physical structure. Its lossl
 
 Lighting reads as originating below the keycaps: isolated screen-blended channel emission, a bright lower edge and restrained multiply reflection retain the cap's neutral shading. Both layers use the same effect energy and disappear at zero brightness. Emblem controls are native radio groups for seven-color steady or native gradient, plus five brightness steps. There is no arbitrary RGB control for the emblem. Application remains explicit and independent from key backlighting.
 
-The installer shares the pale green/cream background, existing fox artwork and FOXORA mark. It exposes custom destination selection, a Chinese personal-use notice and author attribution. Settings → About repeats the notice, version and author, and presents a real Xiaohongshu icon linked to the supplied homepage.
+The installer shares the pale green/cream background, existing fox artwork and FOXORA mark. It exposes custom destination selection, a Chinese AGPL-3.0 notice and author attribution. Settings → About repeats the notice, version and author, and presents a real Xiaohongshu icon linked to the supplied homepage.
 
 Color/brightness choices retain visible text and focus cues. Navigation and input do not wait on decorative motion. Hidden windows suspend frame rendering; motion preferences suppress movement. The current about surface was checked at 1400×960 and 1100×740; installation was manually verified by the user.
 
