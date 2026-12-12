@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · [Download the installer](https://github.com/Panda-995/Sunday98/releases/latest)
 
+[![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)](LICENSE)
+
 Sunday98 is a Windows configuration app for the FOXORA Sunday98 keyboard, made by 熊猫不是猫 (Panda-995). Use it to configure keys, Fn shortcuts, and lighting, test key input, and see how often you use each key.
 
 ![Sunday98 key heatmap showing sample data](docs/images/heatmap.png)
@@ -58,3 +60,7 @@ npm run installer
 熊猫不是猫 · [Xiaohongshu profile](https://xhslink.cn/o/2pNNTwJOYjg)
 
 For personal use only. Resale is prohibited. See the [personal-use notice](installer/personal-use.txt). FOXORA and other brand marks belong to their respective owners.
+
+## License
+
+This project is licensed under [AGPL-3.0](LICENSE).
