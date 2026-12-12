@@ -10,7 +10,7 @@ paths.cjs recognizes installed.json beside an installed executable. Installed da
 
 The only author-home external navigation uses a fixed HTTPS URL in the main process through shell.openExternal. The renderer cannot pass arbitrary URLs. Test mode returns the destination without opening the system browser.
 
-The installer uses Inno Setup, a stable AppId, a selectable installation directory, per-user shortcuts and a personal-use license page. Runtime files and installed.json are packaged; user data is excluded. Current source tests and screenshot tools use the project's pinned Playwright dependency. Historical versions and temporary testing trees are not required to build the current release.
+The installer uses Inno Setup, a stable AppId, a selectable installation directory, per-user shortcuts and an AGPL-3.0 license page. Runtime files and installed.json are packaged; user data is excluded. Current source tests and screenshot tools use the project's pinned Playwright dependency. Historical versions and temporary testing trees are not required to build the current release.
 
 lighting.cjs centralizes recovered mode capabilities for protocol serialization. Unsupported speed/brightness fields remain untouched; parsing normalizes custom/off values. research/lighting-oem.json is independently extracted from OEM INI and UTF-16 XML and records source hashes, native IDs and original effect IDs separately. The tests compare all 20 mappings and 500 parameter combinations.
 
