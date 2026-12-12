@@ -3,6 +3,7 @@
   "version": "0.7.0",
   "private": true,
   "description": "Sunday98 portable keyboard manager",
+  "license": "AGPL-3.0",
   "main": "src/main/main.cjs",
   "scripts": {
     "start": "electron .",
