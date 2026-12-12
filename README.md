@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [下载安装包](https://github.com/Panda-995/Sunday98/releases/latest)
 
+[![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)](LICENSE)
+
 Sunday98 是由熊猫不是猫制作的 Windows 键盘配置工具，适用于 FOXORA Sunday98。可以用它设置键位、Fn 快捷键和灯光，测试按键，并查看日常按键次数。
 
 ![Sunday98 首页按键热力图，使用演示数据](docs/images/heatmap.png)
@@ -58,3 +60,7 @@ npm run installer
 熊猫不是猫 · [小红书主页](https://xhslink.cn/o/2pNNTwJOYjg)
 
 仅供个人使用，禁止贩卖。完整提示见[个人使用说明](installer/personal-use.txt)。FOXORA 和其他品牌标识归各自权利人所有。
+
+## 许可证
+
+本项目采用 [AGPL-3.0](LICENSE) 开源协议。
