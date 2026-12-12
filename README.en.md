@@ -59,7 +59,7 @@ npm run installer
 
 熊猫不是猫 · [Xiaohongshu profile](https://xhslink.cn/o/2pNNTwJOYjg)
 
-For personal use only. Resale is prohibited. See the [personal-use notice](installer/personal-use.txt). FOXORA and other brand marks belong to their respective owners.
+Released under [AGPL-3.0](LICENSE): free to use, modify and redistribute, including commercially. Network services built on this project must be released under AGPL-3.0 as well. See the [notice shipped with the installer](installer/personal-use.txt). FOXORA and other brand marks belong to their respective owners.
 
 ## License
 
