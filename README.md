@@ -1,6 +1,6 @@
 # Sunday98
 
-[下载安装包](https://github.com/Panda-995/Sunday98/releases/latest) · [English](README.en.md) · [AGPL-3.0](LICENSE)
+[下载安装包](https://github.com/Panda-995/Sunday98/releases/latest) · [English](README.en.md) · [![AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)](LICENSE)
 
 想把 **Fn + 方向键** 设成切歌、调音量，又不想改掉方向键本身的功能？在 Sunday98 里，改 Fn 层就行。你还可以单独设置方向键上方的铭牌灯，或者打开热力图，看看自己一天到底敲了多少次退格键。
 
