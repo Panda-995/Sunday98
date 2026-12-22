@@ -64,3 +64,15 @@ npm run installer
 ## 作者与许可
 
 作者：[熊猫不是猫](https://xhslink.cn/o/2pNNTwJOYjg)。项目采用 [AGPL-3.0](LICENSE)，允许商用、修改和再分发，请遵守许可证中的版权声明和源码提供要求。另见[安装包内的授权说明](installer/personal-use.txt)。FOXORA 及其他品牌标识归各自权利人所有。
+
+---
+
+## Support | 支持
+
+如果这个项目对你有帮助，欢迎赞赏支持！
+
+<p align="center">
+  <img src=".github/赞赏码.png" width="200" alt="赞赏码">
+  <br>
+  <sub>赞赏码</sub>
+</p>
