@@ -64,3 +64,15 @@ Released under [AGPL-3.0](LICENSE): free to use, modify and redistribute, includ
 ## License
 
 This project is licensed under [AGPL-3.0](LICENSE).
+
+---
+
+## Support
+
+If this project helps you, your support is greatly appreciated!
+
+<p align="center">
+  <img src=".github/赞赏码.png" width="200" alt="Tip QR code">
+  <br>
+  <sub>Tip QR code</sub>
+</p>
